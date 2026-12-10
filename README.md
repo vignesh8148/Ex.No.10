@@ -1,7 +1,7 @@
 # Ex.No.10 Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
 
-### Date: 09-12-2026
-### Reg. No.: 212224230114
+### Date: 10-12-2026
+### Reg. No.: 212225240183
 ## Aim
 To show how different prompt patterns (query decomposition, decision making, answer engineering, fact check list, tail generation, menu actions and semantic filter) can be used to create content such as articles and stories with ChatGPT, and how the structure of the prompt changes the coherence, structure and quality of the result.
 
